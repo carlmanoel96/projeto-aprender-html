@@ -1,3 +1,5 @@
 Aprendendo a upar arquivos para o GitHub.
 
 Novo texto inserido 08:54 08/06/2026
+
+Novo texto para aprender comandos 09:02 08/06/2026
